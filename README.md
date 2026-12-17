@@ -1,1 +1,0 @@
-this web-site show little part of skills as asoftware engineer
