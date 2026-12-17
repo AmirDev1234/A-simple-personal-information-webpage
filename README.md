@@ -1,0 +1,1 @@
+A simple personal information webpage that introduces me, my interests, programming skills, and experience with web development technologies. Created using HTML and CSS as a small practice project.
